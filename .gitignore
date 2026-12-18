@@ -6,7 +6,7 @@ __pycache__/
 *.pyc
 .venv/
 
-# Model files
+# Model filesgit
 *.pkl
 *.joblib
 

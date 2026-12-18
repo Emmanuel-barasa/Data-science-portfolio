@@ -1,0 +1,20 @@
+# PyCharm
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Model files
+*.pkl
+*.joblib
+
+# Datasets
+*.csv
+
+# Secrets
+.env
+
+# Jupyter
+.ipynb_checkpoints/
